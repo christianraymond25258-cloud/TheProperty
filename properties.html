@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Luxury Properties - Christian Luxury Homes</title>
+  <meta name="description" content="Explore our exclusive collection of luxury properties in Nairobi's most prestigious neighborhoods - Karen, Runda, Kitisuru, Muthaiga, and beyond.">
+  <meta name="keywords" content="luxury homes Kenya, Nairobi properties, Karen villas, Runda estates, Kitisuru homes, premium real estate Kenya, Christian Luxury Homes">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/drift-zoom/drift-basic.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="properties-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt="Christian Luxury Homes"> -->
+        <h1 class="sitename">Christian Luxury Homes</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="properties.html" class="active">Properties</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="agents.html">Our Team</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li class="dropdown"><a href="#"><span>Resources</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="property-details.html">Property Details</a></li>
+              <li><a href="service-details.html">Our Services</a></li>
+              <li><a href="agent-profile.html">Meet Our Agents</a></li>
+              <li><a href="blog-details.html">Featured Articles</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="contact.html">Schedule Viewing</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1 class="heading-title">Exceptional Luxury Properties in Nairobi</h1>
+              <p class="mb-0">
+                Discover our curated collection of distinguished homes in Kenya's most prestigious neighborhoods. 
+                Each property in our portfolio represents the pinnacle of luxury living in Nairobi, thoughtfully 
+                designed to provide exceptional value and timeless elegance. From elegant Karen villas to modern 
+                Runda estates and sophisticated Kitisuru residences, Christian Luxury Homes offers properties 
+                that exceed expectations and create lasting legacies for discerning families.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Properties</li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+
+          <div class="col-lg-8">
+
+            <div class="properties-header mb-4">
+              <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                <div class="view-toggle d-flex gap-2">
+                  <button class="btn btn-outline-secondary btn-sm view-btn active" data-view="grid">
+                    <i class="bi bi-grid-3x3-gap"></i> Grid
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm view-btn" data-view="list">
+                    <i class="bi bi-list"></i> List
+                  </button>
+                </div>
+                <div class="sort-dropdown">
+                  <select class="form-select form-select-sm">
+                    <option>Sort by: Featured First</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Recently Listed</option>
+                    <option>Square Footage</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="properties-grid view-grid active" data-aos="fade-up" data-aos-delay="200">
+              <div class="row g-4">
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-interior-2.webp" alt="Karen Luxury Villa" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge featured">Featured</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="32"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 320M</div>
+                      <h4 class="property-title">Contemporary Karen Villa with Ngong View</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Karen Estate, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 6 Bed</span>
+                        <span><i class="bi bi-water"></i> 7 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 850 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-8.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Catherine Wambui</strong>
+                          <small>Head of Sales & Marketing</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-interior-4.webp" alt="Modern Runda Mansion" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="28"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 425M</div>
+                      <h4 class="property-title">Modern Architectural Masterpiece in Runda</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Runda Paradise Estate, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 7 Bed</span>
+                        <span><i class="bi bi-water"></i> 8 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 1,050 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-9.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>David Ochieng</strong>
+                          <small>Senior Property Advisor</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-2.webp" alt="Kitisuru Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge new-listing">New Listing</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="24"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 285M</div>
+                      <h4 class="property-title">Elegant Kitisuru Estate with Pool & Gardens</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Kitisuru Heights, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 5 Bed</span>
+                        <span><i class="bi bi-water"></i> 6 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 720 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-10.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Amina Hassan</strong>
+                          <small>Investment Specialist</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-3.webp" alt="Muthaiga Classic Villa" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="26"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 265M</div>
+                      <h4 class="property-title">Timeless Classic Villa in Muthaiga</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Muthaiga North, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 5 Bed</span>
+                        <span><i class="bi bi-water"></i> 6 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 680 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-7.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Christian Mwangi</strong>
+                          <small>Founder & CEO</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-interior-3.webp" alt="Lavington Penthouse" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge featured">Featured</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="20"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 195M</div>
+                      <h4 class="property-title">Sky-High Luxury Penthouse with City Views</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Lavington, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 4 Bed</span>
+                        <span><i class="bi bi-water"></i> 5 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 450 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-8.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Catherine Wambui</strong>
+                          <small>Head of Sales & Marketing</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-1.webp" alt="Gigiri Diplomatic Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="30"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 380M</div>
+                      <h4 class="property-title">Secure Diplomatic Estate Near UN Complex</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Gigiri, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 6 Bed</span>
+                        <span><i class="bi bi-water"></i> 7 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 820 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-9.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>David Ochieng</strong>
+                          <small>Senior Property Advisor</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-4.webp" alt="Ridgeways Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge new-listing">New Listing</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="22"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 245M</div>
+                      <h4 class="property-title">Contemporary Family Home in Ridgeways</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Ridgeways Estate, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 5 Bed</span>
+                        <span><i class="bi bi-water"></i> 5 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 620 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-10.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Amina Hassan</strong>
+                          <small>Investment Specialist</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-5.webp" alt="Spring Valley Manor" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge featured">Featured</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="35"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 340M</div>
+                      <h4 class="property-title">Stately Spring Valley Manor with Mature Gardens</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Spring Valley, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 6 Bed</span>
+                        <span><i class="bi bi-water"></i> 6 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 780 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-7.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Christian Mwangi</strong>
+                          <small>Founder & CEO</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-interior-1.webp" alt="Westlands Luxury Apartment" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="18"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 135M</div>
+                      <h4 class="property-title">Premium Westlands Apartment with Amenities</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Westlands, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 3 Bed</span>
+                        <span><i class="bi bi-water"></i> 4 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 320 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-8.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Catherine Wambui</strong>
+                          <small>Head of Sales & Marketing</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-6.webp" alt="Rosslyn Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge new-listing">New Listing</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="25"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 215M</div>
+                      <h4 class="property-title">Modern Rosslyn Estate with Valley Views</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Rosslyn Lone Tree Estate, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 4 Bed</span>
+                        <span><i class="bi bi-water"></i> 5 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 550 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-9.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>David Ochieng</strong>
+                          <small>Senior Property Advisor</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-interior-5.webp" alt="Karen Downs Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge featured">Featured</span>
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="29"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 295M</div>
+                      <h4 class="property-title">Luxury Karen Downs Home with Guest Wing</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Karen Downs, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 5 Bed</span>
+                        <span><i class="bi bi-water"></i> 6 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 740 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-10.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Amina Hassan</strong>
+                          <small>Investment Specialist</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                  <div class="property-card">
+                    <div class="property-image">
+                      <img src="assets/img/real-estate/property-exterior-7.webp" alt="Loresho Estate" class="img-fluid">
+                      <div class="property-badges">
+                        <span class="badge for-sale">For Sale</span>
+                      </div>
+                      <div class="property-overlay">
+                        <button class="favorite-btn"><i class="bi bi-heart"></i></button>
+                        <button class="gallery-btn" data-count="27"><i class="bi bi-images"></i></button>
+                      </div>
+                    </div>
+                    <div class="property-content">
+                      <div class="property-price">KES 275M</div>
+                      <h4 class="property-title">Sophisticated Loresho Estate Home</h4>
+                      <p class="property-location"><i class="bi bi-geo-alt"></i> Loresho Ridge, Nairobi, Kenya</p>
+                      <div class="property-features">
+                        <span><i class="bi bi-house"></i> 5 Bed</span>
+                        <span><i class="bi bi-water"></i> 5 Bath</span>
+                        <span><i class="bi bi-arrows-angle-expand"></i> 690 m²</span>
+                      </div>
+                      <div class="property-agent">
+                        <img src="assets/img/team/team-7.webp" alt="Agent" class="agent-avatar">
+                        <div class="agent-info">
+                          <strong>Christian Mwangi</strong>
+                          <small>Founder & CEO</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination-wrapper mt-5" data-aos="fade-up" data-aos-delay="300">
+              <nav aria-label="Properties pagination">
+                <ul class="pagination justify-content-center">
+                  <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">
+                      <i class="bi bi-chevron-left"></i>
+                    </a>
+                  </li>
+                  <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                  <li class="page-item"><a class="page-link" href="#">2</a></li>
+                  <li class="page-item"><a class="page-link" href="#">3</a></li>
+                  <li class="page-item"><a class="page-link" href="#">4</a></li>
+                  <li class="page-item">
+                    <a class="page-link" href="#">
+                      <i class="bi bi-chevron-right"></i>
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+          </div>
+
+          <div class="col-lg-4">
+
+            <!-- Search Filter Widget -->
+            <div class="sidebar-widget search-filter">
+              <h5 class="widget-title">Refine Your Search</h5>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">Location</label>
+                  <select class="form-select">
+                    <option>All Locations</option>
+                    <option>Karen</option>
+                    <option>Runda</option>
+                    <option>Kitisuru</option>
+                    <option>Muthaiga</option>
+                    <option>Lavington</option>
+                    <option>Gigiri</option>
+                    <option>Spring Valley</option>
+                    <option>Ridgeways</option>
+                    <option>Rosslyn</option>
+                    <option>Loresho</option>
+                    <option>Westlands</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Property Type</label>
+                  <select class="form-select">
+                    <option>All Types</option>
+                    <option>Luxury Villa</option>
+                    <option>Mansion</option>
+                    <option>Estate Home</option>
+                    <option>Penthouse</option>
+                    <option>Luxury Apartment</option>
+                    <option>Custom Build</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Price Range (KES)</label>
+                  <select class="form-select">
+                    <option>Any Price</option>
+                    <option>Under 100M</option>
+                    <option>100M - 200M</option>
+                    <option>200M - 300M</option>
+                    <option>300M - 400M</option>
+                    <option>400M - 500M</option>
+                    <option>Above 500M</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Bedrooms</label>
+                  <select class="form-select">
+                    <option>Any</option>
+                    <option>3+</option>
+                    <option>4+</option>
+                    <option>5+</option>
+                    <option>6+</option>
+                    <option>7+</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Bathrooms</label>
+                  <select class="form-select">
+                    <option>Any</option>
+                    <option>3+</option>
+                    <option>4+</option>
+                    <option>5+</option>
+                    <option>6+</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Apply Filters</button>
+              </form>
+            </div>
+
+            <!-- Featured Properties Widget -->
+            <div class="sidebar-widget featured-properties">
+              <h5 class="widget-title">Featured Properties</h5>
+
+              <div class="featured-property-item">
+                <img src="assets/img/real-estate/property-thumb-1.webp" alt="Featured Property" class="img-fluid">
+                <div class="featured-property-info">
+                  <h6>Karen Luxury Villa</h6>
+                  <p class="location"><i class="bi bi-geo-alt"></i> Karen, Nairobi</p>
+                  <p class="price">KES 320M</p>
+                </div>
+              </div>
+
+              <div class="featured-property-item">
+                <img src="assets/img/real-estate/property-thumb-2.webp" alt="Featured Property" class="img-fluid">
+                <div class="featured-property-info">
+                  <h6>Runda Mansion</h6>
+                  <p class="location"><i class="bi bi-geo-alt"></i> Runda, Nairobi</p>
+                  <p class="price">KES 425M</p>
+                </div>
+              </div>
+
+              <div class="featured-property-item">
+                <img src="assets/img/real-estate/property-thumb-3.webp" alt="Featured Property" class="img-fluid">
+                <div class="featured-property-info">
+                  <h6>Kitisuru Estate</h6>
+                  <p class="location"><i class="bi bi-geo-alt"></i> Kitisuru, Nairobi</p>
+                  <p class="price">KES 285M</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Price Range Widget -->
+            <div class="sidebar-widget price-range">
+              <h5 class="widget-title">Browse by Price</h5>
+              <div class="price-list">
+                <a href="#" class="price-range-item">
+                  <span>Under KES 100M</span>
+                  <strong class="text-primary">12 Properties</strong>
+                </a>
+                <a href="#" class="price-range-item">
+                  <span>KES 100M - 200M</span>
+                  <strong class="text-primary">24 Properties</strong>
+                </a>
+                <a href="#" class="price-range-item">
+                  <span>KES 200M - 300M</span>
+                  <strong class="text-primary">18 Properties</strong>
+                </a>
+                <a href="#" class="price-range-item">
+                  <span>KES 300M - 400M</span>
+                  <strong class="text-primary">15 Properties</strong>
+                </a>
+                <a href="#" class="price-range-item">
+                  <span>Above KES 400M</span>
+                  <strong class="text-primary">8 Properties</strong>
+                </a>
+              </div>
+            </div>
+
+            <!-- Contact Agent -->
+            <div class="sidebar-widget contact-agent">
+              <h5 class="widget-title">Schedule a Private Viewing</h5>
+              <p class="mb-3">Our luxury property specialists are ready to assist you in finding your perfect home in Nairobi.</p>
+              <form>
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="mb-3">
+                  <input type="email" class="form-control" placeholder="Email Address" required>
+                </div>
+                <div class="mb-3">
+                  <input type="tel" class="form-control" placeholder="Phone Number (+254...)">
+                </div>
+                <div class="mb-3">
+                  <textarea class="form-control" rows="3" placeholder="I'm interested in properties in..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Request Information</button>
+              </form>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Properties Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="row gy-5">
+
+        <div class="col-lg-4">
+          <div class="footer-content">
+            <a href="index.html" class="logo d-flex align-items-center mb-4">
+              <span class="sitename">Christian Luxury Homes</span>
+            </a>
+            <p class="mb-4">
+              Christian Luxury Homes crafts elegant, high-end residences across Kenya with a focus on quality, 
+              design, and client satisfaction. Since 2010, we have delivered bespoke luxury homes that blend 
+              international standards with Kenyan excellence, creating spaces that offer style, comfort, and 
+              lasting value.
+            </p>
+
+            <div class="newsletter-form">
+              <h5>Exclusive Property Alerts</h5>
+              <form action="forms/newsletter.php" method="post" class="php-email-form">
+                <div class="input-group">
+                  <input type="email" name="email" class="form-control" placeholder="Enter your email" required="">
+                  <button type="submit" class="btn-subscribe">
+                    <i class="bi bi-send"></i>
+                  </button>
+                </div>
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Thank you for subscribing to our exclusive listings!</div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+              <li><a href="properties.html"><i class="bi bi-chevron-right"></i> Properties</a></li>
+              <li><a href="services.html"><i class="bi bi-chevron-right"></i> Services</a></li>
+              <li><a href="agents.html"><i class="bi bi-chevron-right"></i> Our Team</a></li>
+              <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <div class="footer-links">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#"><i class="bi bi-chevron-right"></i> Buy a Home</a></li>
+              <li><a href="#"><i class="bi bi-chevron-right"></i> Sell Your Property</a></li>
+              <li><a href="#"><i class="bi bi-chevron-right"></i> Custom Build</a></li>
+              <li><a href="#"><i class="bi bi-chevron-right"></i> Investment Consulting</a></li>
+              <li><a href="#"><i class="bi bi-chevron-right"></i> Property Management</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="footer-contact">
+            <h4>Get in Touch</h4>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="contact-info">
+                <p>Westlands Office Park, Waiyaki Way<br>Nairobi, Kenya</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="bi bi-telephone"></i>
+              </div>
+              <div class="contact-info">
+                <p>+254 720 123 456</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div class="contact-info">
+                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="167f78707956757e647f65627f77787a636e63646f7e797b7365387579387d73">[email&#160;protected]</a></p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="copyright">
+              <p>© <span>Copyright</span> <strong class="px-1 sitename">Christian Luxury Homes</strong> <span>All Rights Reserved</span></p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="footer-bottom-links">
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="terms.html">Terms of Service</a>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/drift-zoom/Drift.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
